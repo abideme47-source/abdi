@@ -1,0 +1,6 @@
+{
+  "name": "Dr Abdi Specialty Dental Clinic",
+  "description": "Premium specialty dental clinic at Solyana Building, 4th Floor, Lideta (Near Balcha Hospital), Addis Ababa, Ethiopia. Offering advanced specialty dentistry, dental implants, veneers, orthodontics, and personalized patient care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
